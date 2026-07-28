@@ -51,7 +51,7 @@ date: 2026-06-04 20:53:18
 
 本着友好互相进步的原则，被本站友链收录的博客允许博客文章内容的衍生品的分享和分发，但仍需标注出处。  
 本着互联网开放精神，你可以在博客文章下方留言要求授权博文的衍生品的分享和分发，标注你的网站地址。  
-禁止多篇文章的批量转载。不会在其他站点投稿。如有侵权欢迎联系举报邮箱：i#rusin.lol（把 `#` 改为 `@`）。
+禁止多篇文章的批量转载。不会在其他站点投稿。如有侵权欢迎联系举报邮箱：i#rusin7.com（把 `#` 改为 `@`）。
 
 ## 网站源代码协议
 
@@ -59,12 +59,12 @@ date: 2026-06-04 20:53:18
 
 ## 评论协议
 
-- 评论为 [Waline](https://waline.js.org)，请使用 [Markdown](https://life.rusin.lol/post/markdown  "Markdown 语法教程") 进行格式化以保证美观性，如不会使用 Markdown 参见 [Markdown 语法教程](https://life.rusin.lol/post/markdown "参见此教程")。
+- 评论为 [Waline](https://waline.js.org)，请使用 [Markdown](https://life.rusin7.com/post/markdown  "Markdown 语法教程") 进行格式化以保证美观性，如不会使用 Markdown 参见 [Markdown 语法教程](https://life.rusin7.com/post/markdown "参见此教程")。
 
 ## 附件
 
 ```markdown
 >
->  本内容引用自[如形の博客](https://blog.rusin.lol "点击打开")，已征得[作者同意](https://blog.rusin.lol/privacy "引用要求")
+>  本内容引用自[如形の博客](https://blog.rusin7.com "点击打开")，已征得[作者同意](https://blog.rusin7.com/privacy "引用要求")
 >
 ```

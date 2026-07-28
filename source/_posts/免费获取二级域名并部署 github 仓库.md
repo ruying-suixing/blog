@@ -48,7 +48,7 @@ sticky: 10
 {% tip error %}~Digitalplat 于 2026/3/20（文章发布约一周后） 左右更新 UI 和页面交互，文章中获取部分截图为旧版，可能无法对应位置，但操作基本相同。~{% endtip %}
 {% tip fa-atom, sync %}Update: 本文章已更新至最新。{% endtip %}
 
-{% link 旧版存档,点击查看旧版,https://life.rusin.lol/post/dpdns-org/ %}
+{% link 旧版存档,点击查看旧版,https://life.rusin7.com/post/dpdns-org/ %}
 
 {% link DigitalPlat Domains 仪表盘,下滑找到我的域名统计-最大允许域名数,https://dash.domain.digitalplat.org/dashboard %}
 

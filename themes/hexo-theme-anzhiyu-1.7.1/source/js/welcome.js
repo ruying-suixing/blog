@@ -1,6 +1,6 @@
 likeMe({
     el: '#likeme',                                  // 必需：容器选择器
-    serverURL: 'https://like.rusin.lol',    // 必需：服务端地址，结尾勿带 /
+    serverURL: 'https://like.rusin7.com',    // 必需：服务端地址，结尾勿带 /
     color: '#ff9797'                                // 可选：主题颜色，默认为 #ff9797
 });
 

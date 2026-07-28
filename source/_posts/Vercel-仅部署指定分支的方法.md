@@ -4,8 +4,8 @@ abbrlink: 2431487467
 date: 2026-05-12 20:55:55
 tags: Git
 categories: 网站开发
-cover: https://image.rusin.lol/file/1779520261508_Canvas-Ruom.webp
-top_img: https://image.rusin.lol/file/1779520261508_Canvas-Ruom.webp
+cover: https://image.rusin7.com/file/1779520261508_Canvas-Ruom.webp
+top_img: https://image.rusin7.com/file/1779520261508_Canvas-Ruom.webp
 ---
 
 ## 如何指定特殊分支
